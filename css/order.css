@@ -1,0 +1,30 @@
+/* Heedifi Studio order page. Loads after brand.css and doc.css. */
+.st{margin:1.2rem 0 2rem}
+.st fieldset{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);padding:1rem 1.1rem 1.2rem;margin:0 0 1rem}
+.st legend{font-weight:650;padding:0 .4rem}
+.st .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:.8rem 1rem}
+.st label{display:block;font-size:.92rem;color:var(--ink-2)}
+.st label span{display:block;margin-bottom:.2rem}
+.st label small{display:block;color:var(--muted);font-size:.82rem;margin-top:.15rem}
+.st input,.st select,.st textarea{width:100%;font:inherit;padding:.5rem .6rem;border:1px solid var(--line-2);border-radius:6px;background:#fff;color:var(--ink)}
+.st textarea{min-height:5.5rem;resize:vertical}
+.st .wide-f{grid-column:1/-1}
+.st .styles{margin-bottom:1rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(10rem,1fr));gap:.7rem}
+.st .styles label{border:1px solid var(--line-2);border-radius:var(--r);padding:.7rem .8rem;cursor:pointer;background:#fff}
+.st .styles label:has(input:checked){border-color:var(--ink);box-shadow:0 0 0 2px var(--gold-line)}
+.st .styles input{width:auto;margin-right:.4rem}
+.st input[type=color]{height:2.6rem;padding:.2rem;width:5rem}
+.st input[type=checkbox]{width:auto;margin:0 .5rem 0 0;vertical-align:-2px}
+.st input[type=file]{background:transparent;border:0;padding:.3rem 0}
+.st .files{margin:.6rem 0 0;padding:.7rem .9rem;background:var(--paper-2);border-radius:6px;font-size:.93rem}
+.st .files ul{margin:.3rem 0 0;padding-left:1.1rem}
+.st .linkbtn{background:none;border:0;color:var(--bad);text-decoration:underline;cursor:pointer;font:inherit;padding:0;margin-left:.5rem}
+.st .bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin:1.2rem 0}
+.st .msg{padding:.75rem .95rem;border-radius:6px;margin:.8rem 0}
+.st .msg.ok{background:var(--ok-soft);color:var(--ok)}
+.st .msg.err{background:var(--bad-soft);color:var(--bad)}
+.st .card{border:1px solid var(--line);border-radius:var(--r-lg);background:var(--surface);padding:1.2rem 1.3rem;margin:0 0 1rem;box-shadow:var(--shadow-sm)}
+.st .card h2{margin-top:0;font-size:1.3rem}
+.st .status{display:inline-block;background:var(--gold-soft);color:var(--ink);border:1px solid var(--gold-line);border-radius:999px;padding:.15rem .7rem;font-size:.85rem;font-weight:600}
+.st .confirm{display:flex;align-items:flex-start;gap:.2rem;margin:.6rem 0}
+.st ol.steps-mini{padding-left:1.2rem}
