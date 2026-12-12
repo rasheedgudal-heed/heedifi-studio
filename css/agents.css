@@ -12,7 +12,7 @@ table.compare{border-collapse:collapse;width:100%;min-width:40rem;font-size:.95r
 table.compare th,table.compare td{border-bottom:1px solid var(--line);padding:.6rem .7rem;text-align:left;vertical-align:top}
 table.compare thead th{border-bottom:1px solid var(--ink);font-size:.82rem}
 table.compare tbody th{font-weight:600}
-table.compare tr.us{background:var(--gold-soft, #fbf6e6)}
+table.compare tr.us{background:var(--paper-2);box-shadow:inset 3px 0 0 var(--accent)}
 table.compare tr.us th,table.compare tr.us td{font-weight:500}
 .sheet{border:1px solid var(--line-2);background:#fff;font-size:.86rem}
 .sheet header{border-bottom:1px solid var(--ink);padding:.55rem .9rem;font-family:var(--mono);font-size:.76rem}
@@ -24,3 +24,7 @@ table.compare tr.us th,table.compare tr.us td{font-weight:500}
 .sheet .okline{border-left:3px solid var(--ok,#1a7f4b);background:var(--ok-soft,#e8f5ee);padding:.6rem .9rem;margin:0;font-size:.84rem}
 .sheet figcaption{padding:.55rem .9rem;color:var(--muted);font-size:.78rem}
 .notlegal{font-size:.9rem;color:var(--muted)}
+/* Brand review 12 Dec: stop the hero sample table widening the grid on phones */
+.hero-grid>*{min-width:0}
+.sheet{overflow-x:auto}
+.sheet td.r{white-space:normal}
