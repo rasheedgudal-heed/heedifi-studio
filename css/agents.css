@@ -1,0 +1,26 @@
+/* Letting agent compliance pages (studio.heedifi.com/agents/). Loads after landing.css, before v2.css. */
+.law{display:grid;gap:1rem;margin:0 0 1.5rem}
+@media (min-width:48rem){.law{grid-template-columns:repeat(2,1fr)}}
+.law div{border:1px solid var(--line);border-left:3px solid var(--accent);padding:1rem 1.1rem;background:var(--surface)}
+.law h3{margin:0 0 .35rem;font-size:1.02rem}
+.law p{margin:0;color:var(--ink-2);font-size:.96rem}
+.law .src{display:block;margin-top:.45rem;font-family:var(--mono);font-size:.78rem;color:var(--muted)}
+.cost{border:1px solid var(--line-2);padding:1rem 1.2rem;margin:1.2rem 0;background:var(--paper-2)}
+.cost p{margin:.2rem 0}
+.compare-wrap{overflow-x:auto;margin:1rem 0 1.5rem}
+table.compare{border-collapse:collapse;width:100%;min-width:40rem;font-size:.95rem;background:var(--surface)}
+table.compare th,table.compare td{border-bottom:1px solid var(--line);padding:.6rem .7rem;text-align:left;vertical-align:top}
+table.compare thead th{border-bottom:1px solid var(--ink);font-size:.82rem}
+table.compare tbody th{font-weight:600}
+table.compare tr.us{background:var(--gold-soft, #fbf6e6)}
+table.compare tr.us th,table.compare tr.us td{font-weight:500}
+.sheet{border:1px solid var(--line-2);background:#fff;font-size:.86rem}
+.sheet header{border-bottom:1px solid var(--ink);padding:.55rem .9rem;font-family:var(--mono);font-size:.76rem}
+.sheet table{border-collapse:collapse;width:100%}
+.sheet th,.sheet td{padding:.45rem .9rem;border-bottom:1px solid var(--line);text-align:left}
+.sheet th{font-family:var(--mono);font-weight:500;font-size:.74rem}
+.sheet td.r{text-align:right;white-space:nowrap}
+.sheet .flag{border-left:3px solid var(--bad,#b42318);background:var(--bad-soft,#fdecea);padding:.6rem .9rem;margin:0;font-size:.84rem}
+.sheet .okline{border-left:3px solid var(--ok,#1a7f4b);background:var(--ok-soft,#e8f5ee);padding:.6rem .9rem;margin:0;font-size:.84rem}
+.sheet figcaption{padding:.55rem .9rem;color:var(--muted);font-size:.78rem}
+.notlegal{font-size:.9rem;color:var(--muted)}
