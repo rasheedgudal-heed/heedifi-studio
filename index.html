@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="/css/landing.css">
 <script src="/js/landing.js" defer></script>
 </head>
-<body>
+<body class="has-mobile-cta">
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap wide">
 <a class="brand" href="/" aria-label="Heedifi Studio home"><img src="/img/mark.svg" alt="" width="32" height="32">Heedifi Studio</a>
@@ -22,12 +22,26 @@
 <div class="head-cta"><a class="btn btn-primary btn-sm" href="#pricing">From £395</a></div>
 </div></header>
 <main id="main">
-<section class="hero"><div class="wrap">
-<p class="eyebrow">Fixed-price websites for small UK businesses</p>
+<div class="hero"><div class="wrap wide hero-grid">
+<div class="hero-copy">
+<p class="pill"><span class="dot" aria-hidden="true"></span>Fixed-price websites for small UK businesses</p>
 <h1>A professional website, without the meetings</h1>
 <p class="lede">Tell us about your business in a 10-minute online brief. We write the words, build the pages, and send your first version within 5 working days. One fixed price, two rounds of changes from your private order page, and no sales calls.</p>
-<p class="ctas"><a class="btn btn-primary" href="#pricing">See prices</a> <a class="btn btn-secondary" href="#how">How it works</a></p>
-</div></section>
+<div class="ctas"><a class="btn btn-primary btn-lg" href="#pricing">See prices from £395 <span class="arrow" aria-hidden="true">&rarr;</span></a> <a class="btn btn-secondary btn-lg" href="#styles">See the three styles</a></div>
+<ul class="trust-row" aria-label="Why you can trust Heedifi Studio">
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.4 7.5 9.5 4.4-1.1 7.5-4.9 7.5-9.5V6L12 3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m8.8 12 2.2 2.2 4.3-4.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>Full refund within 14 days</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>Secure checkout by Revolut</li>
+<li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20.5h16M6 20.5V9.5M18 20.5V9.5M10 20.5v-6h4v6M3.5 9.5 12 4l8.5 5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>UK company <a href="https://find-and-update.company-information.service.gov.uk/company/17588604" rel="noopener">no. 17588604</a></span></li>
+</ul>
+</div>
+<div class="hero-visual">
+<figure class="preview" aria-label="Demo website in the Bold style for a made-up plumbing business">
+<div class="chrome" aria-hidden="true"><span></span><span></span><span></span><b>studio.heedifi.com/ace-plumbing &middot; demo</b></div>
+<img class="demo-shot" src="/img/demo/bold.png" alt="" width="960" height="600">
+<figcaption>Demo site for a made-up business, in the Bold style. Your site uses your words, photos and colour.</figcaption>
+</figure>
+</div>
+</div></div>
 <section id="how" class="tint"><div class="wrap">
 <h2>How it works</h2>
 <ol class="steps">
@@ -36,7 +50,15 @@
 <li><p><strong>Review and go live.</strong> Your first version arrives within 5 working days of your brief. Ask for changes twice from your order page, then approve it and it goes live.</p></li>
 </ol>
 </div></section>
-<section id="pricing"><div class="wrap">
+<section id="styles" aria-labelledby="styles-h"><div class="wrap wide">
+<div class="section-head center"><p class="kicker">Three styles</p><h2 id="styles-h">Pick a style, add your colour</h2><p>Every site has click-to-call buttons, a contact panel and a call bar on phones. These are demo sites for a made-up business.</p></div>
+<div class="styles-grid">
+<figure><img src="/img/demo/classic.png" alt="Classic style demo: serif headings on white" width="960" height="600" loading="lazy"><figcaption><strong>Classic</strong> Calm and traditional. Suits clinics, solicitors and established firms.</figcaption></figure>
+<figure><img src="/img/demo/bold.png" alt="Bold style demo: large dark header with orange buttons" width="960" height="600" loading="lazy"><figcaption><strong>Bold</strong> Big, confident headings. Suits trades and emergency services.</figcaption></figure>
+<figure><img src="/img/demo/minimal.png" alt="Minimal style demo: light, borderless layout" width="960" height="600" loading="lazy"><figcaption><strong>Minimal</strong> Light and spacious. Suits salons, studios and shops.</figcaption></figure>
+</div>
+</div></section>
+<section id="pricing" class="alt"><div class="wrap">
 <div class="section-head"><h2>Prices</h2><p>One payment. No contract, no monthly fee in the first year. Heedifi Ltd is not VAT registered, so there's no VAT to add.</p></div>
 <div class="prices two">
 <div class="price">
@@ -45,7 +67,7 @@
 <ul class="ticks"><li>One long page, written for you</li><li>Works on phones, fast to load</li><li>Click-to-call and email buttons</li><li>Search basics: page title and description for your area</li><li>Two rounds of changes</li><li>Hosting included for 12 months</li></ul>
 <p class="ctas"><a class="btn btn-primary btn-block paylink" data-plan="studio_landing" href="mailto:info@heedifi.com?subject=Heedifi%20Studio%20landing%20page%20(%C2%A3395)">Book for £395</a></p>
 </div>
-<div class="price feat"><span class="ribbon">Most popular</span>
+<div class="price feat"><span class="ribbon">Full website</span>
 <p class="label">Small business website</p><p class="who">For trades, clinics, salons, shops and local services</p>
 <p class="amt">£795</p>
 <ul class="ticks"><li>4 pages (home, services, about, contact), written for you</li><li>Works on phones, fast to load</li><li>Click-to-call and email buttons</li><li>Page titles and descriptions for your area and services</li><li>Two rounds of changes</li><li>Hosting included for 12 months</li></ul>
@@ -53,6 +75,23 @@
 </div>
 </div>
 <p class="fine center">Full refund if you cancel within 14 days of paying. Your domain stays yours, and you can have a copy of your site's files at any time. <a href="/terms/">Terms</a></p>
+</div></section>
+<section aria-labelledby="company"><div class="wrap wide">
+<div class="split">
+<div class="section-head">
+<p class="kicker">Who you're dealing with</p>
+<h2 id="company">A small UK company, in plain sight</h2>
+<p>Heedifi Studio is part of Heedifi Ltd, a company registered in England and Wales that also builds <a href="https://registerready.heedifi.com/">RegisterReady</a> and <a href="https://statementsort.heedifi.com/">StatementSort</a>. You can check our details on Companies House, and email us before you book.</p>
+</div>
+<dl class="company-card">
+<div><dt>Company</dt><dd>Heedifi Ltd</dd></div>
+<div><dt>Company number</dt><dd><a href="https://find-and-update.company-information.service.gov.uk/company/17588604" rel="noopener">17588604</a> (Companies House)</dd></div>
+<div><dt>Registered office</dt><dd>66 Paul Street, London, EC2A 4NA</dd></div>
+<div><dt>Contact</dt><dd><a href="mailto:info@heedifi.com">info@heedifi.com</a></dd></div>
+<div><dt>Payments</dt><dd>Revolut secure checkout</dd></div>
+<div><dt>Refunds</dt><dd>Full refund if you cancel within 14 days. <a href="/terms/">Terms</a></dd></div>
+</dl>
+</div>
 </div></section>
 <section id="faq" class="tint"><div class="wrap">
 <h2>Questions</h2>
@@ -66,10 +105,19 @@
 <p>We draft them with AI tools from your brief, using only the facts you give us. We never add reviews, awards or claims you didn't give us. You check everything in the preview before it goes live.</p>
 <h3>Who owns the website?</h3>
 <p>Once you've paid, the words are yours, and you can have a copy of your site's files at any time.</p>
-<h3>Who are you?</h3>
-<p>Heedifi Studio is part of Heedifi Ltd, a UK company (number 17588604) that also builds <a href="https://registerready.heedifi.com/">RegisterReady</a> and <a href="https://statementsort.heedifi.com/">StatementSort</a>.</p>
+</div></section>
+<section class="final" aria-labelledby="final-h"><div class="wrap wide final-inner">
+<div>
+<h2 id="final-h">Your first version within 5 working days</h2>
+<p>From £395. Two rounds of changes, hosting for 12 months, and a full refund if you cancel within 14 days.</p>
+</div>
+<a class="btn btn-gold btn-lg" href="#pricing">Choose your package <span class="arrow" aria-hidden="true">&rarr;</span></a>
 </div></section>
 </main>
+<div class="mobile-cta" aria-label="Book">
+<p><b>From £395</b><br><span>First version in 5 working days</span></p>
+<a class="btn btn-primary" href="#pricing">See prices</a>
+</div>
 <footer><div class="wrap wide">
 <div class="foot-legal">
 <p>&copy; 2026 Heedifi Ltd. Registered in England and Wales, company no. <a href="https://find-and-update.company-information.service.gov.uk/company/17588604" rel="noopener">17588604</a>. Registered office: 66 Paul Street, London, England, EC2A 4NA. Heedifi Ltd is not VAT registered. <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · <a href="mailto:info@heedifi.com">info@heedifi.com</a></p>
