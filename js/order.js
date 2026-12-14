@@ -16,7 +16,7 @@ function errOf(r,d){var e=new Error((d&&d.error&&d.error.message)||(d&&d.message
 function post(path,body){return fetch(API+path,{method:'POST',credentials:'omit',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.assign({t:token},body||{}))})
 .then(function(r){return r.json().catch(function(){return{};}).then(function(d){if(!r.ok)throw errOf(r,d);return d;});});}
 function msg(text,kind){return el('p',{class:'msg '+(kind||'ok'),role:kind==='err'?'alert':'status',text:text});}
-if(!token){lede.textContent='This page needs the private link from your order email. Open that email and use its button.';return;}
+if(!token){lede.textContent='This page needs the private link from your order email. Open that email and use its button. Lost it? ';lede.appendChild(el('a',{href:'/link/',text:'Get it emailed again'}));return;}
 
 var FIELDS=[
 ['business_name','Business name','text',null,false,80],
@@ -35,7 +35,7 @@ var FIELDS=[
 var STYLES=[['classic','Classic','Serif headings, calm and traditional'],['bold','Bold','Dark header, strong colour'],['minimal','Minimal','Light, clean and simple']];
 
 var state=null;
-function load(){return post('/studio/job').then(function(d){state=d;render();}).catch(function(e){lede.textContent=e.status===401?'This link is not valid. Use the link in your order email.':e.message;});}
+function load(){return post('/studio/job').then(function(d){state=d;render();}).catch(function(e){if(e.status===401){lede.textContent='This link is not valid. Use the link in your order email, or ';lede.appendChild(el('a',{href:'/link/',text:'get a fresh link emailed to you'}));lede.appendChild(document.createTextNode('.'));}else lede.textContent=e.message;});}
 
 function render(){clear();
 var s=state;

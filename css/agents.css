@@ -30,3 +30,6 @@ table.compare tr.us th,table.compare tr.us td{font-weight:500}
 .sheet td.r{white-space:normal}
 @media (min-width:56rem){.prices.one{grid-template-columns:1fr;max-width:48rem;margin-left:auto;margin-right:auto}}
 .prices.bundle{margin-top:1.5rem}
+.resend-form{max-width:28rem;margin:1.2rem 0 1.5rem;display:grid;gap:.5rem}
+.resend-form input{font:inherit;padding:.55rem .65rem;border:1px solid var(--line-2);border-radius:var(--r-sm);background:#fff;color:var(--ink)}
+.resend-form .btn{justify-self:start}
