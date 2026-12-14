@@ -14,7 +14,7 @@ var fallback=a.href,label=a.textContent,done=false,ctl=new AbortController(),q=n
 function go(u){if(done)return;done=true;clearTimeout(t);location.href=u;}
 var t=setTimeout(function(){ctl.abort();go(fallback);},TIMEOUT_MS);
 a.setAttribute('aria-busy','true');a.setAttribute('aria-disabled','true');a.dataset.label=label;a.textContent='Opening secure checkout…';
-var body={product:PRODUCT,utm_source:utm(q,'utm_source'),utm_medium:utm(q,'utm_medium'),utm_campaign:utm(q,'utm_campaign')};
+var body={product:a.dataset.product||PRODUCT,utm_source:utm(q,'utm_source'),utm_medium:utm(q,'utm_medium'),utm_campaign:utm(q,'utm_campaign')};
 if(a.dataset.plan){body.plan=a.dataset.plan;}
 fetch(API_BASE+'/checkout',{method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',signal:ctl.signal,
 body:JSON.stringify(body)})
