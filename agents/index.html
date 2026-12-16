@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://heedifi-api.heedifi.workers.dev/checkout https://heedifi-api.heedifi.workers.dev/e; base-uri 'none'; object-src 'none'; font-src 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://heedifi-api.heedifi.workers.dev/checkout https://heedifi-api.heedifi.workers.dev/waitlist https://heedifi-api.heedifi.workers.dev/e; base-uri 'none'; object-src 'none'; font-src 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Letting agent fees page check: Tenant Fees Act and CRA | Heedifi</title>
@@ -37,6 +37,7 @@
 <h1>Is your fees page legal? Trading Standards can fine you £5,000 if it isn't.</h1>
 <p class="lede">Every letting agent must publish its full fee list, its client money protection scheme and its redress scheme on its own website. It's easy to get one detail wrong: fees shown without VAT, no "per tenant" or "per property", a tenant fee that's now banned, or no copy of the CMP certificate. We check your fees line by line against the law, flag every problem in plain English, and hand you paste-ready pages for your website.</p>
 <div class="ctas"><a class="btn btn-primary btn-lg" href="#pricing">Check my fees from £149</a> <a class="btn btn-secondary btn-lg" href="#law">What the law requires</a></div>
+<p class="fine">Landlords asking about the new register? <a href="#free-checklist">Get the free register checklist</a>.</p>
 <ul class="trust-row" aria-label="Why you can trust Heedifi">
 <li>Ready in 2 working days, or refunded automatically</li>
 <li>Full refund within 14 days</li>
@@ -150,6 +151,22 @@
 </div>
 </div></section>
 
+<section id="free-checklist" aria-labelledby="lead-h"><div class="wrap">
+<div class="lead-box">
+<h2 id="lead-h">Free: the landlord register checklist for your landlords</h2>
+<p>A printable list of everything the new rental property register asks for, with a property worksheet for certificate dates. We'll also email you 30 and 7 days before your region's deadline.</p>
+<form id="lead-form" novalidate>
+<div class="row2">
+<div><label for="lead-email">Work email</label><input type="email" id="lead-email" name="email" autocomplete="email" required></div>
+<div><label for="lead-region">Where are your managed properties?</label><select id="lead-region" name="region" required><option value="">Choose a region</option><option>West Midlands</option><option>East of England</option><option>East Midlands</option><option>South East</option><option>Yorkshire and the Humber</option><option>North West</option><option>North East</option><option>London</option><option>South West</option><option>More than one region</option></select></div>
+</div>
+<div class="consent"><input type="checkbox" id="lead-consent" name="consent" required><label for="lead-consent">Email me the checklist, my region's deadline reminders and occasional RegisterReady news. I can unsubscribe at any time. See the <a href="https://registerready.heedifi.com/privacy.html">privacy notice</a>.</label></div>
+<p class="lead-error" role="alert"></p>
+<div><button class="btn btn-primary" type="submit">Email me the free checklist</button></div>
+</form>
+<p class="fine">One email to confirm your address, then the checklist. No payment. Not legal advice.</p>
+</div></div></section>
+
 <section id="faq" class="tint"><div class="wrap">
 <h2>Questions</h2>
 <h3>Will this make my website compliant?</h3>
@@ -182,5 +199,6 @@
 </div>
 </div></footer>
 <script defer src="/js/funnel.js" data-site="studio"></script>
+<script defer src="/js/lead.js"></script>
 </body>
 </html>
