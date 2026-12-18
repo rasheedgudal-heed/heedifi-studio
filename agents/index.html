@@ -2,7 +2,7 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://heedifi-api.heedifi.workers.dev/checkout https://heedifi-api.heedifi.workers.dev/waitlist https://heedifi-api.heedifi.workers.dev/e; base-uri 'none'; object-src 'none'; font-src 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://heedifi-api.heedifi.workers.dev/studio/scan https://heedifi-api.heedifi.workers.dev/checkout https://heedifi-api.heedifi.workers.dev/waitlist https://heedifi-api.heedifi.workers.dev/e; base-uri 'none'; object-src 'none'; font-src 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Letting agent fees page check: Tenant Fees Act and CRA | Heedifi</title>
@@ -27,7 +27,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap wide">
 <a class="brand" href="/agents/" aria-label="Heedifi letting agent compliance pages"><img src="/img/mark.svg" alt="" width="32" height="32">Heedifi for letting agents</a>
-<nav class="nav" aria-label="Main"><a href="#law">What the law says</a><a href="#why">Why us</a><a href="#pricing">Prices</a><a href="#faq">Questions</a></nav>
+<nav class="nav" aria-label="Main"><a href="#scan">Free check</a><a href="#law">What the law says</a><a href="#why">Why us</a><a href="#pricing">Prices</a><a href="#faq">Questions</a></nav>
 <div class="head-cta"><a class="btn btn-primary btn-sm" href="#pricing">£149</a></div>
 </div></header>
 <main id="main">
@@ -36,7 +36,7 @@
 <p class="pill">For letting and managing agents in England</p>
 <h1>Is your fees page legal? Trading Standards can fine you £5,000 if it isn't.</h1>
 <p class="lede">Every letting agent must publish its full fee list, its client money protection scheme and its redress scheme on its own website. It's easy to get one detail wrong: fees shown without VAT, no "per tenant" or "per property", a tenant fee that's now banned, or no copy of the CMP certificate. We check your fees line by line against the law, flag every problem in plain English, and hand you paste-ready pages for your website.</p>
-<div class="ctas"><a class="btn btn-primary btn-lg" href="#pricing">Check my fees from £149</a> <a class="btn btn-secondary btn-lg" href="#law">What the law requires</a></div>
+<div class="ctas"><a class="btn btn-primary btn-lg" href="#pricing">Check my fees from £149</a> <a class="btn btn-secondary btn-lg" href="#scan">Check my website free</a></div>
 <p class="fine">Landlords asking about the new register? <a href="#free-checklist">Get the free register checklist</a>.</p>
 <ul class="trust-row" aria-label="Why you can trust Heedifi">
 <li>Ready in 2 working days, or refunded automatically</li>
@@ -68,6 +68,21 @@
 </figure>
 </div>
 </div></div>
+
+<section id="scan" aria-labelledby="scan-h"><div class="wrap">
+<div class="scan-box">
+<p class="kicker">Free, instant</p>
+<h2 id="scan-h">See the first 3 problems on your live fees page</h2>
+<p>Type your website. We read your public fees, redress and client money pages and show you what Trading Standards would spot first. Takes about 15 seconds, no email needed.</p>
+<form id="scan-form" class="scan-form" novalidate>
+<label for="scan-site">Your agency's website</label>
+<div class="scan-row"><input id="scan-site" name="site" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="youragency.co.uk" required maxlength="200"><button class="btn btn-primary" type="submit">Check my website free</button></div>
+<p class="scan-error" role="alert"></p>
+</form>
+<p class="scan-fine">We don't store your website address. An automatic check of public pages only. Not legal advice.</p>
+<div id="scan-result" class="scan-result" tabindex="-1" aria-live="polite" hidden></div>
+</div>
+</div></section>
 
 <section id="law" class="tint" aria-labelledby="law-h"><div class="wrap">
 <div class="section-head"><p class="kicker">The must-haves</p><h2 id="law-h">What the law says your website must show</h2><p>These are legal duties, not good practice. If one is missing or wrong, the fine falls on the agency.</p></div>
@@ -200,5 +215,6 @@
 </div></footer>
 <script defer src="/js/funnel.js" data-site="studio"></script>
 <script defer src="/js/lead.js"></script>
+<script defer src="/js/agent-scan.js"></script>
 </body>
 </html>
